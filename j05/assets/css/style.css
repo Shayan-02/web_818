@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+.icon{
+    font-size: 30px;
+}
+
+.fa-telegram{
+    color: cornflowerblue;
+}
+
+.fa-whatsapp{
+    color: lightgreen;
+}
+
+.fa-google{
+    background-color: crimson;
+}
