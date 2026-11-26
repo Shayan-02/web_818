@@ -1,0 +1,24 @@
+* {
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+
+ul {
+    text-align: center;
+    background-color: #0C5B89;
+}
+
+li {
+    display: inline-block;
+    margin: 10px;
+    padding: 15px 0;
+}
+
+a {
+    color: white;
+}
