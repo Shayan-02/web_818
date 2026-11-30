@@ -1,0 +1,40 @@
+@font-face {
+    font-family: vazir;
+    src: url(./../fonts/Vazir.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    direction: rtl;
+    font-family: vazir;
+}
+
+/* header */
+/* nav */
+
+ul.menu {
+    display: flex;
+    flex-direction: row;
+    /* نحوه چیدمان در محور اصلی */
+    /* justify-content: center; */
+    justify-content: space-evenly;
+    /* نحوه چیدمان در محور فرعی (ثانویه) */
+    align-items: center;
+    background-color: #f8c9c9;
+    height: 120px;
+}
+
+li.item {
+    /* display: inline-block; */
+    margin: 10px;
+    /* background-color: aquamarine; */
+}
+
+ul li a {
+    color: #292929;
+
+}
