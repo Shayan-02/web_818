@@ -1,0 +1,129 @@
+@font-face {
+    font-family: vazir;
+    src: url(./../fonts/Vazir.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    direction: rtl;
+    text-decoration: none;
+    list-style: none;
+    font-family: vazir;
+}
+
+html {
+    background-color: #0D1219;
+}
+
+/* start header */
+
+/* start ads */
+
+.ads {
+    background-color: #000033;
+    width: 100%;
+    height: 70px;
+    text-align: center;
+    /* border-bottom: 1px solid gray; */
+}
+
+.ads #ads-image {
+    width: 50%;
+    height: 100%;
+}
+
+/* .ads a {
+    padding: 10px 12px;
+    background-color: gray;
+    border-radius: 50%;
+} */
+
+/* end ads */
+
+/* start nav */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid gray;
+}
+
+.top-bar {
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70%;
+}
+
+.right ul {
+    display: flex;
+}
+
+.right ul li {
+    padding: 10px;
+}
+
+.right a {
+    color: #939597c4;
+    /* font-weight: bold; */
+    font-size: 16px;
+}
+
+.right a:hover {
+    color: white;
+    transition: all 0.5s ease-in-out;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.khadamat-box {
+    border-left: 1px solid #838282;
+}
+
+#khadamat {
+    border: 1px solid gray;
+    border-radius: 8px;
+    padding: 10px;
+    margin-left: 20px;
+    width: 150px;
+    font-weight: 400;
+    color: white;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#khadamat:hover {
+    background-color: #1D2531;
+    transition: all 0.3s ease-in-out;
+}
+
+/* #pype{
+    font-size: 40px;
+    color: rgba(255, 255, 255, 0.5);
+    font-weight: 100;
+} */
+
+svg {
+    color: white;
+    font-size: 20px;
+}
+
+#profile{
+    border-radius: 50%;
+    width: 40px;
+}
+
+/* end nav */
+
+/* end header */
