@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+p{
+    font-size: 1.1rem;
+}
+
+.first{
+    background-color: coral;
+    /* padding-left: 110px; */
+    position: relative;
+    top: 20px;
+    left: 50px;
+}
+
+.second{
+    background-color: cornflowerblue;
+    position: relative;
+    left: 110px;
+    top: 30px;
+    /* bottom: 300px; */
+}
+
+a{
+    position: fixed;
+    bottom: 40px;
+    left: 30px;
+    background-color: aliceblue;
+    z-index: 100;
+}

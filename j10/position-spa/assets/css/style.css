@@ -1,0 +1,97 @@
+@font-face {
+    font-family: vazir;
+    src: url(./../fonts/Vazir.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    direction : rtl;
+    font-family: vazir;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.page{
+    width: 100vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#page-1{
+    background-image: url(./../images/1.jpg);
+}
+
+#page-2 {
+    background-image: url(./../images/2.jpg);
+}
+
+#page-3 {
+    background-image: url(./../images/3.jpg);
+}
+
+#page-4 {
+    background-image: url(./../images/4.jpg);
+}
+
+nav{
+    position: fixed;
+    width: fit-content;
+    height: fit-content;
+    margin: auto 0  ;
+    inset: 0;
+    background-color: white;
+    border-top-left-radius: 1rem;
+    border-bottom-left-radius: 1rem;
+}
+
+nav ul{
+    display: flex;
+    flex-direction: column;
+}
+
+nav ul li{
+    padding: .6rem 1.2rem;
+}
+
+nav ul li::before{
+    content: "◀️ ";
+    font-size: 1.2rem;
+}
+
+nav ul li::after{
+    content: " ▶️";
+    font-size: 1.2rem;
+}
+
+nav ul li a{
+    color: black;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+nav ul li:hover{
+    background-color: darksalmon;
+}
+
+li:first-child{
+    padding-top: 1.2rem;
+}
+
+li:last-child{
+    padding-bottom: 1.2rem;
+}
+
+li:first-child:hover{
+    border-top-left-radius: 1rem;
+}
+
+li:last-child:hover{
+    border-bottom-left-radius: 1rem;
+}
